@@ -62,3 +62,4 @@ heatmap(matriz_prueba,
         Rowv = NA,
         Colv = NA,
         scale = "none")
+#iwrghfwhkjwdhc
